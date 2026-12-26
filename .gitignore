@@ -1,0 +1,11 @@
+# Compiled files
+output/
+*.exe
+*.o
+/fraude
+
+# Generated report
+rapport.txt
+
+# Editor settings
+.vscode/
